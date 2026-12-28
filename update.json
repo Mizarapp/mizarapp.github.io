@@ -1,0 +1,17 @@
+{
+ "code": 22503315,
+ "name": "1.7",
+ "notes": "",
+ "apps": {
+  "arm64-v8a": {
+   "url": "https://mizarapp.github.io/app/Mizar-1.7.apk",
+   "sha256": "4eacea62bdae19cfccb6d8309f70bc9bff310a00cbfe37e7ccf769eca448e3f7",
+   "size": 45528255
+  },
+  "armeabi-v7a": {
+   "url": "https://mizarapp.github.io/app/Mizar-1.7-32bit.apk",
+   "sha256": "a423a37be53c0dd896724f236ce1e2dc81a15d360c0a09d5a87206a89a1cc828",
+   "size": 41229199
+  }
+ }
+}
