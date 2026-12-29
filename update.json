@@ -1,17 +1,17 @@
 {
- "code": 22503315,
- "name": "1.7",
- "notes": "",
+ "code": 22503319,
+ "name": "1.9",
+ "notes": "• صفحة دراسة جديدة، صممها بيدك بالودجات والألوان\n• زر البداية: من 3 لـ5 أزرار، وإنت تختار شنو تفتح\n• حركات أنعم وأحلى بكل التطبيق\n• خطة اليوم: اكتب شنو تدرس وأشّر الي تخلصه\n• مؤقت تركيز إلك وحدك، بـ3 أشكال\n• الأكثر مراجعة صار يحسب البطاقات بس\n• الإعدادات أرتب، والي تستعمله هواي صار أول",
  "apps": {
   "arm64-v8a": {
-   "url": "https://mizarapp.github.io/app/Mizar-1.7.apk",
-   "sha256": "4eacea62bdae19cfccb6d8309f70bc9bff310a00cbfe37e7ccf769eca448e3f7",
-   "size": 45528255
+   "url": "https://mizarapp.github.io/app/Mizar-1.9.apk",
+   "sha256": "877347e3b4829826631d000eaba9d7c738f3f481c07fdf67a6b89b9406a4b829",
+   "size": 45629939
   },
   "armeabi-v7a": {
-   "url": "https://mizarapp.github.io/app/Mizar-1.7-32bit.apk",
-   "sha256": "a423a37be53c0dd896724f236ce1e2dc81a15d360c0a09d5a87206a89a1cc828",
-   "size": 41229199
+   "url": "https://mizarapp.github.io/app/Mizar-1.9-32bit.apk",
+   "sha256": "2cadce5e9b384a47d5767f3dc041df6a254ae1220c2044528e5e29dd07930b22",
+   "size": 41330883
   }
  }
 }
